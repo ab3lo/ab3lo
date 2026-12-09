@@ -1,7 +1,7 @@
 <p align="center">
   <a href="https://riggsware.pages.dev"><img src="https://img.shields.io/badge/riggsware-web_%26_ecommerce-%230b0e0c?style=for-the-badge&logo=cloudflare&logoColor=%2338f57f" alt="riggsware" /></a>
 </p>
-<p align="center"><em>ethical hacker by passion · software engineer by trade</em></p>
+<p align="center"><em>security engineer by passion · software engineer by trade</em></p>
 <div align="center">
 
 <img src="terminal.svg" alt="ab3lo@github terminal" width="100%"/>
